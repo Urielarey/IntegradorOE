@@ -1,0 +1,5 @@
+INICIO = "inicio"
+ESPERANDO_PRODUCTO = "esperando_producto"
+ESPERANDO_ENVIO = "esperando_envio"
+ESPERANDO_PAGO = "esperando_pago"
+PROCESO_FINALIZADO = "proceso_finalizado"
