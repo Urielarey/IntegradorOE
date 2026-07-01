@@ -20,3 +20,5 @@ python bot.py
 3. Seleccionar método de envío
 4. Seleccionar método de pago
 5. Recibir confirmación del pedido
+
+##
